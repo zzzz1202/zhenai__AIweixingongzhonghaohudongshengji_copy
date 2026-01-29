@@ -1,0 +1,16 @@
+{
+  "name": "AI+微信：公众号互动升级的副本",
+  "description": "",
+  "version": "0.0.6",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/MqrJgbHbeVhUUWmNCD_fh.webp.png"
+}
